@@ -1,0 +1,11 @@
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.csproj.AssemblyReference.cache
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\Fehlzeiten.Form1.resources
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.Properties.Resources.resources
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.csproj.GenerateResource.cache
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.csproj.CoreCompileInputs.cache
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\bin\Debug\FehlzeitenNeu.exe.config
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\bin\Debug\FehlzeitenNeu.exe
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\bin\Debug\FehlzeitenNeu.pdb
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.exe
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.pdb
+C:\Users\Julia\source\repos\FehlzeitenNeu\FehlzeitenNeu\obj\Debug\FehlzeitenNeu.FormSchuelerLoeschen.resources

@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|c:\\users\\julia\\source\\repos\\fehlzeitenneu\\fehlzeitenneu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\klassen\\sch\u00FCler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\klassen\\sch\u00FCler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\klassen\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\klassen\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\formschuelerloeschen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\formschuelerloeschen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\formschuelerloeschen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\formschuelerloeschen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\formschuelerloeschen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\formschuelerloeschen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\klassen\\lehrer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\klassen\\lehrer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\fehlzeitenneu\\klassen\\fehlzeit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36287FCD-C6AD-4178-9464-4F2C21715070}|FehlzeitenNeu\\FehlzeitenNeu.csproj|solutionrelative:fehlzeitenneu\\klassen\\fehlzeit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormSchuelerLoeschen.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.cs [Entwurf]",
+              "RelativeToolTip": "FehlzeitenNeu\\FormSchuelerLoeschen.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:23:06.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.Designer.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Form1.Designer.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAjwAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:17:01.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sch\u00FCler.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Sch\u00FCler.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Klassen\\Sch\u00FCler.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Sch\u00FCler.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Klassen\\Sch\u00FCler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:52:50.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Form1.cs",
+              "ViewState": "AgIAALYBAAAAAAAAAAAWwO8BAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:16:50.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Form1.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Form1.cs [Entwurf]",
+              "RelativeToolTip": "FehlzeitenNeu\\Form1.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:39:50.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Person.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Klassen\\Person.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Person.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Klassen\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:54:06.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormSchuelerLoeschen.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.Designer.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\FormSchuelerLoeschen.Designer.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.Designer.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\FormSchuelerLoeschen.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:39:10.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormSchuelerLoeschen.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\FormSchuelerLoeschen.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:24:27.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Lehrer.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Lehrer.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Klassen\\Lehrer.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Lehrer.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Klassen\\Lehrer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:54:31.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Program.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Program.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Program.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:50:04.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Fehlzeit.cs",
+              "DocumentMoniker": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Fehlzeit.cs",
+              "RelativeDocumentMoniker": "FehlzeitenNeu\\Klassen\\Fehlzeit.cs",
+              "ToolTip": "C:\\Users\\Julia\\source\\repos\\FehlzeitenNeu\\FehlzeitenNeu\\Klassen\\Fehlzeit.cs",
+              "RelativeToolTip": "FehlzeitenNeu\\Klassen\\Fehlzeit.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:52:29.989Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
